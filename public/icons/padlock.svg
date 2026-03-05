@@ -1,0 +1,9 @@
+<svg id="padlock" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <g id="Group_4580" data-name="Group 4580" transform="translate(0 0)">
+    <g id="Group_4579" data-name="Group 4579">
+      <path id="Path_14019" data-name="Path 14019" d="M134.9,161.485a.5.5,0,0,0-.251.939v.559h.5v-.559a.5.5,0,0,0-.251-.939Z" transform="translate(-124.902 -149.701)" fill="#010101"/>
+      <path id="Path_14020" data-name="Path 14020" d="M126.995,85.849a.768.768,0,0,0-.767.767v.817h1.534v-.817A.768.768,0,0,0,126.995,85.849Z" transform="translate(-116.995 -79.548)" fill="#010101"/>
+      <path id="Path_14021" data-name="Path 14021" d="M10,0A10,10,0,1,0,20,10,10,10,0,0,0,10,0Zm3.073,15.141H6.928a1.175,1.175,0,0,1-1.175-1.175V10.172a1.175,1.175,0,0,1,.934-1.15V7.309a3.314,3.314,0,1,1,6.628,0V9.022a1.176,1.176,0,0,1,.933,1.15v3.795h0A1.175,1.175,0,0,1,13.073,15.142Z" transform="translate(0 -0.001)" fill="#010101"/>
+    </g>
+  </g>
+</svg>

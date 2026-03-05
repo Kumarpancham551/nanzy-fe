@@ -1,0 +1,833 @@
+[
+  {
+    "title": "UI/UX Designer"
+  },
+  {
+    "title": "Software Developer"
+  },
+  {
+    "title": "Waiter"
+  },
+  {
+    "title": "Bank Manager"
+  },
+  {
+    "title": "Project Manager"
+  },
+  {
+    "title": "Graphic Designer"
+  },
+  {
+    "title": "Data Scientist"
+  },
+  {
+    "title": "Marketing Manager"
+  },
+  {
+    "title": "Financial Analyst"
+  },
+  {
+    "title": "Customer Service Representative"
+  },
+  {
+    "title": "Sales Manager"
+  },
+  {
+    "title": "Product Manager"
+  },
+  {
+    "title": "Business Analyst"
+  },
+  {
+    "title": "Human Resources Manager"
+  },
+  {
+    "title": "Web Developer"
+  },
+  {
+    "title": "Electrical Engineer"
+  },
+  {
+    "title": "Mechanical Engineer"
+  },
+  {
+    "title": "Civil Engineer"
+  },
+  {
+    "title": "IT Support Specialist"
+  },
+  {
+    "title": "Content Writer"
+  },
+  {
+    "title": "Copywriter"
+  },
+  {
+    "title": "Social Media Manager"
+  },
+  {
+    "title": "Digital Marketing Specialist"
+  },
+  {
+    "title": "Operations Manager"
+  },
+  {
+    "title": "Accountant"
+  },
+  {
+    "title": "Receptionist"
+  },
+  {
+    "title": "Administrative Assistant"
+  },
+  {
+    "title": "Office Manager"
+  },
+  {
+    "title": "Event Planner"
+  },
+  {
+    "title": "Public Relations Specialist"
+  },
+  {
+    "title": "Quality Assurance Engineer"
+  },
+  {
+    "title": "Supply Chain Manager"
+  },
+  {
+    "title": "Logistics Coordinator"
+  },
+  {
+    "title": "Database Administrator"
+  },
+  {
+    "title": "Network Engineer"
+  },
+  {
+    "title": "System Administrator"
+  },
+  {
+    "title": "Mobile App Developer"
+  },
+  {
+    "title": "Software Tester"
+  },
+  {
+    "title": "Front-end Developer"
+  },
+  {
+    "title": "Back-end Developer"
+  },
+  {
+    "title": "Full Stack Developer"
+  },
+  {
+    "title": "Cloud Engineer"
+  },
+  {
+    "title": "DevOps Engineer"
+  },
+  {
+    "title": "Security Analyst"
+  },
+  {
+    "title": "SEO Specialist"
+  },
+  {
+    "title": "E-commerce Manager"
+  },
+  {
+    "title": "Brand Manager"
+  },
+  {
+    "title": "Art Director"
+  },
+  {
+    "title": "Animator"
+  },
+  {
+    "title": "Video Editor"
+  },
+  {
+    "title": "Photographer"
+  },
+  {
+    "title": "Architect"
+  },
+  {
+    "title": "Interior Designer"
+  },
+  {
+    "title": "Urban Planner"
+  },
+  {
+    "title": "Real Estate Agent"
+  },
+  {
+    "title": "Property Manager"
+  },
+  {
+    "title": "Mortgage Broker"
+  },
+  {
+    "title": "Loan Officer"
+  },
+  {
+    "title": "Insurance Agent"
+  },
+  {
+    "title": "Claims Adjuster"
+  },
+  {
+    "title": "Underwriter"
+  },
+  {
+    "title": "Actuary"
+  },
+  {
+    "title": "Risk Manager"
+  },
+  {
+    "title": "Compliance Officer"
+  },
+  {
+    "title": "Legal Assistant"
+  },
+  {
+    "title": "Paralegal"
+  },
+  {
+    "title": "Attorney"
+  },
+  {
+    "title": "Judge"
+  },
+  {
+    "title": "Law Clerk"
+  },
+  {
+    "title": "Court Reporter"
+  },
+  {
+    "title": "Medical Doctor"
+  },
+  {
+    "title": "Nurse"
+  },
+  {
+    "title": "Pharmacist"
+  },
+  {
+    "title": "Dentist"
+  },
+  {
+    "title": "Dental Hygienist"
+  },
+  {
+    "title": "Physical Therapist"
+  },
+  {
+    "title": "Occupational Therapist"
+  },
+  {
+    "title": "Medical Lab Technician"
+  },
+  {
+    "title": "Radiologic Technologist"
+  },
+  {
+    "title": "Medical Billing Specialist"
+  },
+  {
+    "title": "Medical Coder"
+  },
+  {
+    "title": "Health Information Manager"
+  },
+  {
+    "title": "Public Health Administrator"
+  },
+  {
+    "title": "Healthcare Consultant"
+  },
+  {
+    "title": "Clinical Research Coordinator"
+  },
+  {
+    "title": "Biostatistician"
+  },
+  {
+    "title": "Epidemiologist"
+  },
+  {
+    "title": "Genetic Counselor"
+  },
+  {
+    "title": "Veterinarian"
+  },
+  {
+    "title": "Veterinary Technician"
+  },
+  {
+    "title": "Nutritionist"
+  },
+  {
+    "title": "Dietitian"
+  },
+  {
+    "title": "Fitness Trainer"
+  },
+  {
+    "title": "Yoga Instructor"
+  },
+  {
+    "title": "Pilates Instructor"
+  },
+  {
+    "title": "Sports Coach"
+  },
+  {
+    "title": "Athletic Trainer"
+  },
+  {
+    "title": "Sports Agent"
+  },
+  {
+    "title": "Sports Marketing Manager"
+  },
+  {
+    "title": "Event Coordinator"
+  },
+  {
+    "title": "Chef"
+  },
+  {
+    "title": "Sous Chef"
+  },
+  {
+    "title": "Line Cook"
+  },
+  {
+    "title": "Pastry Chef"
+  },
+  {
+    "title": "Bartender"
+  },
+  {
+    "title": "Barista"
+  },
+  {
+    "title": "Restaurant Manager"
+  },
+  {
+    "title": "Hotel Manager"
+  },
+  {
+    "title": "Housekeeper"
+  },
+  {
+    "title": "Concierge"
+  },
+  {
+    "title": "Travel Agent"
+  },
+  {
+    "title": "Tour Guide"
+  },
+  {
+    "title": "Flight Attendant"
+  },
+  {
+    "title": "Pilot"
+  },
+  {
+    "title": "Aircraft Mechanic"
+  },
+  {
+    "title": "Air Traffic Controller"
+  },
+  {
+    "title": "Train Conductor"
+  },
+  {
+    "title": "Bus Driver"
+  },
+  {
+    "title": "Truck Driver"
+  },
+  {
+    "title": "Delivery Driver"
+  },
+  {
+    "title": "Dispatcher"
+  },
+  {
+    "title": "Shipping and Receiving Clerk"
+  },
+  {
+    "title": "Warehouse Manager"
+  },
+  {
+    "title": "Inventory Specialist"
+  },
+  {
+    "title": "Forklift Operator"
+  },
+  {
+    "title": "Production Supervisor"
+  },
+  {
+    "title": "Assembly Line Worker"
+  },
+  {
+    "title": "Machinist"
+  },
+  {
+    "title": "Welder"
+  },
+  {
+    "title": "Electrician"
+  },
+  {
+    "title": "Plumber"
+  },
+  {
+    "title": "Carpenter"
+  },
+  {
+    "title": "HVAC Technician"
+  },
+  {
+    "title": "Construction Manager"
+  },
+  {
+    "title": "General Contractor"
+  },
+  {
+    "title": "Surveyor"
+  },
+  {
+    "title": "Landscaper"
+  },
+  {
+    "title": "Gardener"
+  },
+  {
+    "title": "Florist"
+  },
+  {
+    "title": "Agricultural Worker"
+  },
+  {
+    "title": "Farmer"
+  },
+  {
+    "title": "Rancher"
+  },
+  {
+    "title": "Fisherman"
+  },
+  {
+    "title": "Marine Biologist"
+  },
+  {
+    "title": "Environmental Scientist"
+  },
+  {
+    "title": "Geologist"
+  },
+  {
+    "title": "Meteorologist"
+  },
+  {
+    "title": "Oceanographer"
+  },
+  {
+    "title": "Hydrologist"
+  },
+  {
+    "title": "Wildlife Biologist"
+  },
+  {
+    "title": "Conservation Scientist"
+  },
+  {
+    "title": "Park Ranger"
+  },
+  {
+    "title": "Zoologist"
+  },
+  {
+    "title": "Ecologist"
+  },
+  {
+    "title": "Botanist"
+  },
+  {
+    "title": "Forester"
+  },
+  {
+    "title": "Arborist"
+  },
+  {
+    "title": "Urban Forester"
+  },
+  {
+    "title": "Agronomist"
+  },
+  {
+    "title": "Soil Scientist"
+  },
+  {
+    "title": "Food Scientist"
+  },
+  {
+    "title": "Nutrition Scientist"
+  },
+  {
+    "title": "Chemist"
+  },
+  {
+    "title": "Biochemist"
+  },
+  {
+    "title": "Microbiologist"
+  },
+  {
+    "title": "Biomedical Engineer"
+  },
+  {
+    "title": "Geneticist"
+  },
+  {
+    "title": "Physicist"
+  },
+  {
+    "title": "Astronomer"
+  },
+  {
+    "title": "Mathematician"
+  },
+  {
+    "title": "Statistician"
+  },
+  {
+    "title": "Operations Research Analyst"
+  },
+  {
+    "title": "Economist"
+  },
+  {
+    "title": "Sociologist"
+  },
+  {
+    "title": "Psychologist"
+  },
+  {
+    "title": "Psychiatrist"
+  },
+  {
+    "title": "Counselor"
+  },
+  {
+    "title": "Social Worker"
+  },
+  {
+    "title": "Marriage and Family Therapist"
+  },
+  {
+    "title": "School Counselor"
+  },
+  {
+    "title": "Childcare Worker"
+  },
+  {
+    "title": "Preschool Teacher"
+  },
+  {
+    "title": "Elementary School Teacher"
+  },
+  {
+    "title": "Middle School Teacher"
+  },
+  {
+    "title": "High School Teacher"
+  },
+  {
+    "title": "Special Education Teacher"
+  },
+  {
+    "title": "College Professor"
+  },
+  {
+    "title": "Academic Advisor"
+  },
+  {
+    "title": "Librarian"
+  },
+  {
+    "title": "Archivist"
+  },
+  {
+    "title": "Curator"
+  },
+  {
+    "title": "Museum Technician"
+  },
+  {
+    "title": "Art Restorer"
+  },
+  {
+    "title": "Conservator"
+  },
+  {
+    "title": "Gallery Assistant"
+  },
+  {
+    "title": "Musician"
+  },
+  {
+    "title": "Composer"
+  },
+  {
+    "title": "Music Producer"
+  },
+  {
+    "title": "Sound Engineer"
+  },
+  {
+    "title": "Music Teacher"
+  },
+  {
+    "title": "Actor"
+  },
+  {
+    "title": "Director"
+  },
+  {
+    "title": "Producer"
+  },
+  {
+    "title": "Screenwriter"
+  },
+  {
+    "title": "Film Editor"
+  },
+  {
+    "title": "Cinematographer"
+  },
+  {
+    "title": "Set Designer"
+  },
+  {
+    "title": "Costume Designer"
+  },
+  {
+    "title": "Makeup Artist"
+  },
+  {
+    "title": "Hair Stylist"
+  },
+  {
+    "title": "Stage Manager"
+  },
+  {
+    "title": "Choreographer"
+  },
+  {
+    "title": "Dancer"
+  },
+  {
+    "title": "Theater Manager"
+  },
+  {
+    "title": "Publicist"
+  },
+  {
+    "title": "Talent Agent"
+  },
+  {
+    "title": "Booking Agent"
+  },
+  {
+    "title": "Event Promoter"
+  },
+  {
+    "title": "Fundraiser"
+  },
+  {
+    "title": "Grant Writer"
+  },
+  {
+    "title": "Development Director"
+  },
+  {
+    "title": "Nonprofit Manager"
+  },
+  {
+    "title": "Volunteer Coordinator"
+  },
+  {
+    "title": "Program Director"
+  },
+  {
+    "title": "Community Outreach Coordinator"
+  },
+  {
+    "title": "Social Media Influencer"
+  },
+  {
+    "title": "Blogger"
+  },
+  {
+    "title": "Vlogger"
+  },
+  {
+    "title": "Podcaster"
+  },
+  {
+    "title": "Online Course Creator"
+  },
+  {
+    "title": "Digital Product Creator"
+  },
+  {
+    "title": "Affiliate Marketer"
+  },
+  {
+    "title": "E-commerce Store Owner"
+  },
+  {
+    "title": "Dropshipper"
+  },
+  {
+    "title": "Virtual Assistant"
+  },
+  {
+    "title": "Remote Customer Support"
+  },
+  {
+    "title": "Remote IT Support"
+  },
+  {
+    "title": "Writer"
+  },
+  {
+    "title": "Editor"
+  },
+  {
+    "title": "Translator"
+  },
+  {
+    "title": "Interpreter"
+  },
+  {
+    "title": "Financial Consultant"
+  },
+  {
+    "title": "Investment Advisor"
+  },
+  {
+    "title": "Tax Advisor"
+  },
+  {
+    "title": "Estate Planner"
+  },
+  {
+    "title": "Wealth Manager"
+  },
+  {
+    "title": "Insurance Broker"
+  },
+  {
+    "title": "Claims Examiner"
+  },
+  {
+    "title": "Pension Administrator"
+  },
+  {
+    "title": "Benefits Coordinator"
+  },
+  {
+    "title": "Human Resources Specialist"
+  },
+  {
+    "title": "Recruiter"
+  },
+  {
+    "title": "Training and Development Manager"
+  },
+  {
+    "title": "Employee Relations Specialist"
+  },
+  {
+    "title": "Payroll Specialist"
+  },
+  {
+    "title": "Compensation Analyst"
+  },
+  {
+    "title": "Diversity and Inclusion Manager"
+  },
+  {
+    "title": "Chief Human Resources Officer"
+  },
+  {
+    "title": "Chief Executive Officer"
+  },
+  {
+    "title": "Chief Financial Officer"
+  },
+  {
+    "title": "Chief Operating Officer"
+  },
+  {
+    "title": "Chief Technology Officer"
+  },
+  {
+    "title": "Chief Marketing Officer"
+  },
+  {
+    "title": "Chief Information Officer"
+  },
+  {
+    "title": "Chief Innovation Officer"
+  },
+  {
+    "title": "Chief Strategy Officer"
+  },
+  {
+    "title": "Chief Compliance Officer"
+  },
+  {
+    "title": "Chief Risk Officer"
+  },
+  {
+    "title": "Chief Sustainability Officer"
+  },
+  {
+    "title": "Chief Data Officer"
+  },
+  {
+    "title": "Chief Digital Officer"
+  },
+  {
+    "title": "Chief Experience Officer"
+  },
+  {
+    "title": "Chief Growth Officer"
+  },
+  {
+    "title": "Chief People Officer"
+  },
+  {
+    "title": "Chief Product Officer"
+  },
+  {
+    "title": "Chief Revenue Officer"
+  },
+  {
+    "title": "Chief Supply Chain Officer"
+  }
+]

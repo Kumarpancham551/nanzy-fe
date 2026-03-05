@@ -1,0 +1,131 @@
+@media screen and (max-width: 768px) {
+    .left-col {
+        height: initial !important;
+    }
+    .right-col {
+        height: initial !important;
+        padding: 20px 15px;
+    }
+    .login-page-outer {
+        height: initial !important;
+    }
+    .user-content {
+        width: 100%;
+        margin-left: initial;
+        margin-top: 70px;
+    }
+    .reset-page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .choose-option {
+        padding: initial;
+    }
+    .steps-page .btn-group {
+        padding: 20px 0;
+    }
+    .dash-content {
+        padding: 30px 15px;
+    }
+    .dash-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .dash-title h1 {
+        font-size: 30px;
+        margin: 0;
+    }
+    .dash-highlights .dh-block {
+        margin-bottom: 15px;
+    }
+    .dh-block.live-hiring {
+        align-items: center;
+    }
+    .filters {
+        padding-bottom: 10px;
+        overflow-x: auto;
+    }
+    .choose-option {
+        height: initial !important;
+        margin-bottom: 20px;
+    }
+    .dp-select .scrollable {
+        height: initial;
+    }
+    .dp-select .list-group {
+        flex-direction: column;
+        flex-wrap: initial;
+    }
+    .dp-select .list-group-item {
+        width: 100%;
+    }
+    .copyright-menu {
+        flex-direction: column;
+    }
+    .search-drop {
+        right: initial;
+    }
+    .filters ul li {
+        min-width: fit-content;
+    }
+    .post-created-left {
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 30px;
+        height: initial;
+    }
+    .candidate-page {
+        padding-right: 20px;
+        padding-left: 20px;;
+    }
+    .cdr-title {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .cd-review p {
+        width: initial;
+    }
+    .cd-chat-history {
+        height: initial;
+    }
+    .chat-list {
+        gap: initial;
+    }
+    .notify-navigation-fixed {
+        position: absolute;
+        padding: 15px 15px;
+        margin-top: 40px;
+        left: 0;
+        right: 0;
+    }
+    .cdp-ct-email {
+        flex-direction: column;
+    }
+    .steps-page {
+        padding-top: 50px;
+    }
+    .pst-title {
+        font-size: 64px;
+        line-height: 60px;
+    }
+    .table-row th,
+    .table-row td {
+        padding: 0px 20px;
+        min-width: 120px;
+    }
+    .table-row td:last-of-type {
+        min-width: inherit !important;
+    }
+    .table-row th:first-of-type {
+        min-width: 250px !important;
+    }
+    .job-drop button.btn.btn-link.dropdown-toggle {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 10px;
+    }
+    .job-dep ul li {
+        min-width: 102px;
+        text-align: center;
+    }
+}

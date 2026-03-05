@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="25" height="33" viewBox="0 0 25 33">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_20270" data-name="Rectangle 20270" width="6.356" height="6.386" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_38915" data-name="Group 38915" transform="translate(-441.563 -308.167)">
+    <path id="Path_339212" data-name="Path 339212" d="M19.883,33H5.117A5.07,5.07,0,0,1,0,27.977V5.02A5.07,5.07,0,0,1,5.117,0H17.942L25,6.956V27.977A5.07,5.07,0,0,1,19.883,33" transform="translate(441.563 308.168)" fill="#00ac54"/>
+    <g id="Group_38906" data-name="Group 38906" transform="translate(460.207 308.167)" opacity="0.5">
+      <g id="Group_37009" data-name="Group 37009">
+        <g id="Group_37008" data-name="Group 37008" clip-path="url(#clip-path)">
+          <path id="Path_203647" data-name="Path 203647" d="M57.207,6.386H52.159a1.3,1.3,0,0,1-1.3-1.295L50.851,0" transform="translate(-50.851 0.001)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+    <text id="XLS" transform="translate(447.563 328.5)" fill="#fff" font-size="7" font-family="Work Sans" font-weight="700"><tspan x="0" y="0">XLS</tspan></text>
+  </g>
+</svg>

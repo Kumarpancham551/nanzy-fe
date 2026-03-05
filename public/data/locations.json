@@ -1,0 +1,438 @@
+{
+  "countries": [
+    {
+      "name": "United States",
+      "code": "US",
+      "flag": "🇺🇸",
+      "searchString": "united states us usa america",
+      "cities": [
+        "New York", "Los Angeles", "Chicago", "Houston", "Phoenix",
+        "Philadelphia", "San Antonio", "San Diego", "Dallas", "San Jose",
+        "Austin", "Seattle", "Denver", "Boston", "Atlanta",
+        "San Francisco", "New Jersey", "Washington DC", "Miami", "Portland"
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "code": "GB",
+      "flag": "🇬🇧",
+      "searchString": "united kingdom uk gb britain england",
+      "cities": [
+        "London", "Manchester", "Birmingham", "Leeds", "Glasgow",
+        "Liverpool", "Bristol", "Sheffield", "Edinburgh", "Cardiff"
+      ]
+    },
+    {
+      "name": "India",
+      "code": "IN",
+      "flag": "🇮🇳",
+      "searchString": "india in bharat hindustan",
+      "cities": [
+        "Mumbai", "Bangalore", "Delhi", "Hyderabad", "Chennai",
+        "Pune", "Kolkata", "Ahmedabad", "Jaipur", "Surat", "Indore"
+      ]
+    },
+    {
+      "name": "Germany",
+      "code": "DE",
+      "flag": "🇩🇪",
+      "searchString": "germany de deutschland",
+      "cities": [
+        "Berlin", "Munich", "Hamburg", "Frankfurt", "Cologne",
+        "Stuttgart", "Düsseldorf", "Dortmund", "Essen", "Leipzig"
+      ]
+    },
+    {
+      "name": "Canada",
+      "code": "CA",
+      "flag": "🇨🇦",
+      "searchString": "canada ca north america",
+      "cities": [
+        "Toronto", "Vancouver", "Montreal", "Calgary", "Edmonton",
+        "Ottawa", "Winnipeg", "Quebec City", "Hamilton", "Halifax"
+      ]
+    },
+    {
+      "name": "Australia",
+      "code": "AU",
+      "flag": "🇦🇺",
+      "searchString": "australia au oz down under",
+      "cities": [
+        "Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide",
+        "Gold Coast", "Canberra", "Newcastle", "Wollongong", "Hobart"
+      ]
+    },
+    {
+      "name": "France",
+      "code": "FR",
+      "flag": "🇫🇷",
+      "searchString": "france fr french",
+      "cities": [
+        "Paris", "Marseille", "Lyon", "Toulouse", "Nice",
+        "Nantes", "Strasbourg", "Montpellier", "Bordeaux", "Lille"
+      ]
+    },
+    {
+      "name": "Spain",
+      "code": "ES",
+      "flag": "🇪🇸",
+      "searchString": "spain es españa",
+      "cities": [
+        "Madrid", "Barcelona", "Valencia", "Seville", "Zaragoza",
+        "Malaga", "Murcia", "Palma", "Las Palmas", "Bilbao"
+      ]
+    },
+    {
+      "name": "Russia",
+      "code": "RU",
+      "flag": "🇷🇺",
+      "searchString": "russia ru rossiya",
+      "cities": [
+        "Moscow", "Saint Petersburg", "Novosibirsk", "Yekaterinburg", "Kazan",
+        "Nizhny Novgorod", "Chelyabinsk", "Samara", "Omsk", "Rostov-on-Don"
+      ]
+    },
+    {
+      "name": "Switzerland",
+      "code": "CH",
+      "flag": "🇨🇭",
+      "searchString": "switzerland ch suisse svizzera",
+      "cities": [
+        "Zurich", "Geneva", "Basel", "Lausanne", "Bern",
+        "Winterthur", "Lucerne", "St. Gallen", "Lugano", "Thun"
+      ]
+    },
+    {
+      "name": "United Arab Emirates",
+      "code": "AE",
+      "flag": "🇦🇪",
+      "searchString": "united arab emirates ae uae emirates",
+      "cities": [
+        "Dubai", "Abu Dhabi", "Sharjah", "Al Ain", "Ajman",
+        "Ras Al Khaimah", "Fujairah", "Umm Al Quwain", "Khor Fakkan", "Dibba"
+      ]
+    },
+    {
+      "name": "Afghanistan",
+      "code": "AF",
+      "flag": "🇦🇫",
+      "searchString": "afghanistan af",
+      "cities": ["Kabul", "Kandahar", "Herat", "Mazar-i-Sharif", "Jalalabad"]
+    },
+    {
+      "name": "Argentina",
+      "code": "AR",
+      "flag": "🇦🇷",
+      "searchString": "argentina ar",
+      "cities": ["Buenos Aires", "Córdoba", "Rosario", "Mendoza", "La Plata"]
+    },
+    {
+      "name": "Albania",
+      "code": "AL",
+      "flag": "🇦🇱",
+      "searchString": "albania al",
+      "cities": ["Tirana", "Durrës", "Vlorë", "Shkodër", "Elbasan"]
+    },
+    {
+      "name": "Algeria",
+      "code": "DZ",
+      "flag": "🇩🇿",
+      "searchString": "algeria dz",
+      "cities": ["Algiers", "Oran", "Constantine", "Annaba", "Blida"]
+    },
+    {
+      "name": "Armenia",
+      "code": "AM",
+      "flag": "🇦🇲",
+      "searchString": "armenia am",
+      "cities": ["Yerevan", "Gyumri", "Vanadzor", "Vagharshapat", "Abovyan"]
+    },
+    {
+      "name": "Austria",
+      "code": "AT",
+      "flag": "🇦🇹",
+      "searchString": "austria at",
+      "cities": ["Vienna", "Graz", "Linz", "Salzburg", "Innsbruck"]
+    },
+    {
+      "name": "Bahamas",
+      "code": "BS",
+      "flag": "🇧🇸",
+      "searchString": "bahamas bs",
+      "cities": ["Nassau", "Freeport", "West End", "Coopers Town", "Marsh Harbour"]
+    },
+    {
+      "name": "Bangladesh",
+      "code": "BD",
+      "flag": "🇧🇩",
+      "searchString": "bangladesh bd",
+      "cities": ["Dhaka", "Chittagong", "Khulna", "Rajshahi", "Sylhet"]
+    },
+    {
+      "name": "Belarus",
+      "code": "BY",
+      "flag": "🇧🇾",
+      "searchString": "belarus by",
+      "cities": ["Minsk", "Gomel", "Mogilev", "Vitebsk", "Grodno"]
+    },
+    {
+      "name": "Belgium",
+      "code": "BE",
+      "flag": "🇧🇪",
+      "searchString": "belgium be",
+      "cities": ["Brussels", "Antwerp", "Ghent", "Charleroi", "Liège"]
+    },
+    {
+      "name": "Brazil",
+      "code": "BR",
+      "flag": "🇧🇷",
+      "searchString": "brazil br",
+      "cities": ["São Paulo", "Rio de Janeiro", "Brasília", "Salvador", "Fortaleza"]
+    },
+    {
+      "name": "Bulgaria",
+      "code": "BG",
+      "flag": "🇧🇬",
+      "searchString": "bulgaria bg",
+      "cities": ["Sofia", "Plovdiv", "Varna", "Burgas", "Ruse"]
+    },
+    {
+      "name": "Cambodia",
+      "code": "KH",
+      "flag": "🇰🇭",
+      "searchString": "cambodia kh",
+      "cities": ["Phnom Penh", "Siem Reap", "Battambang", "Sihanoukville", "Poipet"]
+    },
+    {
+      "name": "Chile",
+      "code": "CL",
+      "flag": "🇨🇱",
+      "searchString": "chile cl",
+      "cities": ["Santiago", "Valparaíso", "Concepción", "La Serena", "Antofagasta"]
+    },
+    {
+      "name": "China",
+      "code": "CN",
+      "flag": "🇨🇳",
+      "searchString": "china cn",
+      "cities": ["Beijing", "Shanghai", "Guangzhou", "Shenzhen", "Chengdu"]
+    },
+    {
+      "name": "Colombia",
+      "code": "CO",
+      "flag": "🇨🇴",
+      "searchString": "colombia co",
+      "cities": ["Bogotá", "Medellín", "Cali", "Barranquilla", "Cartagena"]
+    },
+    {
+      "name": "Croatia",
+      "code": "HR",
+      "flag": "🇭🇷",
+      "searchString": "croatia hr",
+      "cities": ["Zagreb", "Split", "Rijeka", "Osijek", "Zadar"]
+    },
+    {
+      "name": "Czech Republic",
+      "code": "CZ",
+      "flag": "🇨🇿",
+      "searchString": "czech republic cz czechia",
+      "cities": ["Prague", "Brno", "Ostrava", "Plzeň", "Liberec"]
+    },
+    {
+      "name": "Denmark",
+      "code": "DK",
+      "flag": "🇩🇰",
+      "searchString": "denmark dk",
+      "cities": ["Copenhagen", "Aarhus", "Odense", "Aalborg", "Esbjerg"]
+    },
+    {
+      "name": "Egypt",
+      "code": "EG",
+      "flag": "🇪🇬",
+      "searchString": "egypt eg",
+      "cities": ["Cairo", "Alexandria", "Giza", "Shubra El Kheima", "Port Said"]
+    },
+    {
+      "name": "Finland",
+      "code": "FI",
+      "flag": "🇫🇮",
+      "searchString": "finland fi",
+      "cities": ["Helsinki", "Espoo", "Tampere", "Vantaa", "Oulu"]
+    },
+    {
+      "name": "Ghana",
+      "code": "GH",
+      "flag": "🇬🇭",
+      "searchString": "ghana gh",
+      "cities": ["Accra", "Kumasi", "Tamale", "Sekondi-Takoradi", "Ashaiman"]
+    },
+    {
+      "name": "Hong Kong",
+      "code": "HK",
+      "flag": "🇭🇰",
+      "searchString": "hong kong hk",
+      "cities": ["Hong Kong", "Kowloon", "Tsuen Wan", "Yuen Long", "Tuen Mun"]
+    },
+    {
+      "name": "Hungary",
+      "code": "HU",
+      "flag": "🇭🇺",
+      "searchString": "hungary hu",
+      "cities": ["Budapest", "Debrecen", "Szeged", "Miskolc", "Pécs"]
+    },
+    {
+      "name": "Indonesia",
+      "code": "ID",
+      "flag": "🇮🇩",
+      "searchString": "indonesia id",
+      "cities": ["Jakarta", "Surabaya", "Bandung", "Medan", "Semarang"]
+    },
+    {
+      "name": "Iran",
+      "code": "IR",
+      "flag": "🇮🇷",
+      "searchString": "iran ir",
+      "cities": ["Tehran", "Mashhad", "Isfahan", "Karaj", "Tabriz"]
+    },
+    {
+      "name": "Iraq",
+      "code": "IQ",
+      "flag": "🇮🇶",
+      "searchString": "iraq iq",
+      "cities": ["Baghdad", "Basra", "Mosul", "Erbil", "Najaf"]
+    },
+    {
+      "name": "Ireland",
+      "code": "IE",
+      "flag": "🇮🇪",
+      "searchString": "ireland ie",
+      "cities": ["Dublin", "Cork", "Limerick", "Galway", "Waterford"]
+    },
+    {
+      "name": "Israel",
+      "code": "IL",
+      "flag": "🇮🇱",
+      "searchString": "israel il",
+      "cities": ["Jerusalem", "Tel Aviv", "Haifa", "Rishon LeZion", "Petah Tikva"]
+    },
+    {
+      "name": "Italy",
+      "code": "IT",
+      "flag": "🇮🇹",
+      "searchString": "italy it",
+      "cities": ["Rome", "Milan", "Naples", "Turin", "Palermo"]
+    },
+    {
+      "name": "Japan",
+      "code": "JP",
+      "flag": "🇯🇵",
+      "searchString": "japan jp",
+      "cities": ["Tokyo", "Yokohama", "Osaka", "Nagoya", "Sapporo"]
+    },
+    {
+      "name": "Kuwait",
+      "code": "KW",
+      "flag": "🇰🇼",
+      "searchString": "kuwait kw",
+      "cities": ["Kuwait City", "Al Ahmadi", "Hawalli", "As Salimiyah", "Sabah Al Salem"]
+    },
+    {
+      "name": "Lebanon",
+      "code": "LB",
+      "flag": "🇱🇧",
+      "searchString": "lebanon lb",
+      "cities": ["Beirut", "Tripoli", "Sidon", "Tyre", "Byblos"]
+    },
+    {
+      "name": "Luxembourg",
+      "code": "LU",
+      "flag": "🇱🇺",
+      "searchString": "luxembourg lu",
+      "cities": ["Luxembourg City", "Esch-sur-Alzette", "Differdange", "Dudelange", "Ettelbruck"]
+    },
+    {
+      "name": "Malaysia",
+      "code": "MY",
+      "flag": "🇲🇾",
+      "searchString": "malaysia my",
+      "cities": ["Kuala Lumpur", "George Town", "Ipoh", "Petaling Jaya", "Shah Alam"]
+    },
+    {
+      "name": "Nepal",
+      "code": "NP",
+      "flag": "🇳🇵",
+      "searchString": "nepal np",
+      "cities": ["Kathmandu", "Pokhara", "Lalitpur", "Bharatpur", "Biratnagar"]
+    },
+    {
+      "name": "Netherlands",
+      "code": "NL",
+      "flag": "🇳🇱",
+      "searchString": "netherlands nl holland",
+      "cities": ["Amsterdam", "Rotterdam", "The Hague", "Utrecht", "Eindhoven"]
+    },
+    {
+      "name": "New Zealand",
+      "code": "NZ",
+      "flag": "🇳🇿",
+      "searchString": "new zealand nz",
+      "cities": ["Auckland", "Wellington", "Christchurch", "Hamilton", "Tauranga"]
+    },
+    {
+      "name": "Nigeria",
+      "code": "NG",
+      "flag": "🇳🇬",
+      "searchString": "nigeria ng",
+      "cities": ["Lagos", "Kano", "Ibadan", "Abuja", "Port Harcourt"]
+    },
+    {
+      "name": "Norway",
+      "code": "NO",
+      "flag": "🇳🇴",
+      "searchString": "norway no",
+      "cities": ["Oslo", "Bergen", "Stavanger", "Trondheim", "Drammen"]
+    },
+    {
+      "name": "Pakistan",
+      "code": "PK",
+      "flag": "🇵🇰",
+      "searchString": "pakistan pk",
+      "cities": ["Karachi", "Lahore", "Faisalabad", "Rawalpindi", "Multan"]
+    },
+    {
+      "name": "Philippines",
+      "code": "PH",
+      "flag": "🇵🇭",
+      "searchString": "philippines ph",
+      "cities": ["Manila", "Quezon City", "Davao City", "Caloocan", "Cebu City"]
+    },
+    {
+      "name": "Poland",
+      "code": "PL",
+      "flag": "🇵🇱",
+      "searchString": "poland pl",
+      "cities": ["Warsaw", "Kraków", "Łódź", "Wrocław", "Poznań"]
+    },
+    {
+      "name": "Portugal",
+      "code": "PT",
+      "flag": "🇵🇹",
+      "searchString": "portugal pt",
+      "cities": ["Lisbon", "Porto", "Vila Nova de Gaia", "Amadora", "Braga"]
+    },
+    {
+      "name": "Qatar",
+      "code": "QA",
+      "flag": "🇶🇦",
+      "searchString": "qatar qa",
+      "cities": ["Doha", "Al Rayyan", "Umm Salal", "Al Wakrah", "Al Khor"]
+    },
+    {
+      "name": "South Korea",
+      "code": "KR",
+      "flag": "🇰🇷",
+      "searchString": "south korea korea kr",
+      "cities": ["Seoul", "Busan", "Incheon", "Daegu", "Daejeon"]
+    }
+  ]
+}

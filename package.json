@@ -1,0 +1,42 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --port 3001",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "latest",
+    "@types/js-cookie": "^3.0.6",
+    "@types/jsonwebtoken": "^9",
+    "nuxt": "^3.9.0",
+    "sass": "^1.89.0",
+    "vue": "^3.3.13"
+  },
+  "dependencies": {
+    "@stripe/stripe-js": "^4.1.0",
+    "@vuelidate/core": "^2.0.3",
+    "@vuelidate/validators": "^2.0.4",
+    "aos": "^2.3.4",
+    "audiobuffer-to-wav": "^1.0.0",
+    "axios": "^1.7.2",
+    "firebase": "^10.12.1",
+    "gsap": "^3.12.5",
+    "jquery": "^3.7.1",
+    "js-cookie": "^3.0.5",
+    "jsonwebtoken": "^9.0.2",
+    "marked": "^13.0.2",
+    "maz-ui": "3.33.0",
+    "openai": "^4.56.0",
+    "TagCloud": "^2.5.0",
+    "vue-audio-visual": "^3.0.7",
+    "vue-tag-cloud": "^0.0.1",
+    "vue3-circle-progress": "^1.0.7",
+    "vue3-lottie": "^3.2.0"
+  },
+  "packageManager": "yarn@4.7.0+sha512.5a0afa1d4c1d844b3447ee3319633797bcd6385d9a44be07993ae52ff4facabccafb4af5dcd1c2f9a94ac113e5e9ff56f6130431905884414229e284e37bb7c9"
+}
